@@ -1,0 +1,6 @@
+@CloudFileManagerAPI_HostAddress = http://localhost:5252
+
+GET {{CloudFileManagerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
